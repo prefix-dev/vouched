@@ -12,6 +12,7 @@ benmoss
 canavandl
 chawyehsu
 chris-thomas-dev
+chrisburr
 claudiushaag
 -codeafridi for spamming
 dagmar-dinjens
